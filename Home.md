@@ -1,6 +1,7 @@
 El objetivo principal de este proyecto es clasificar opiniones ciudadanas en los Objetivos de Desarrollo Sostenible (ODS) 1, 3 y 4. Para ello, se implementaron diferentes modelos de clasificación supervisada (Regresión Logística, K-Vecinos y Naive Bayes), evaluando su desempeño con métricas de calidad como exactitud, precisión y F1-score. La wiki presenta la organización del grupo de trabajo, los resultados de las pruebas realizadas, el análisis de métricas, las conclusiones sobre el modelo escogido y las estrategias derivadas para la organización.
 
-A continuació se encuentra la lista con los entregables
+A continuació se encuentra la lista con los entregables (Todos los archivos se encuentran en el repositorio)
+* Presentación
 * Canvas aprendizaje automatico
 * Entendimiento y preparacón de datos
 * Modelado y evaluación
