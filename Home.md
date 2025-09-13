@@ -1,3 +1,5 @@
+<details>
+
 <summary>Grupo 20</summary>
 
 Para este proyecto, el grupo se organizó con el objetivo de clasificar opiniones de ciudadanos en los ODS 1, 3 y 4, buscando el mejor modelo según el puntaje F1. Se definieron los siguientes roles para cada integrante:
@@ -33,5 +35,5 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
 - **Puntos a mejorar para la siguiente entrega:**
     - Mejor planificación inicial: Aunque tuvimos reuniones, una planificación más detallada desde el principio podría haber evitado parte de la confusión inicial sobre los conceptos.
     - Aprovechar más cada horario de atención y usar el slack como herramienta de resolución de dudas
-
+</details>
 ### **Descripción resultados**
