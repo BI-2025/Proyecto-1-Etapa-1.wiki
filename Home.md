@@ -1,6 +1,6 @@
 <details>
 
-<summary>Grupo 20</summary>
+<summary><h2>Grupo 20</h2></summary>
 
 Para este proyecto, el grupo se organizó con el objetivo de clasificar opiniones de ciudadanos en los ODS 1, 3 y 4, buscando el mejor modelo según el puntaje F1. Se definieron los siguientes roles para cada integrante:
 
@@ -38,17 +38,33 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
 </details>
 
 <details>
-<summary>Metricas de calidad y modelo escogido</summary>
-### Exactitud
+<summary><h2>Metricas de calidad y modelo escogido</h2></summary>
+
+<h3>Exactitud</h3>
 
 Al comparar la exactitud de los tres modelos (KNN, Naive Bayes y Regresión Logística), la Regresión Logística se posicionó como el modelo con el mejor desempeño, alcanzando una exactitud de 96.7%. Esto indica que este modelo fue el que, en términos generales, realizó el mayor número de predicciones correctas en el conjunto de prueba. Sin embargo, la exactitud por sí sola puede ser una métrica engañosa en casos de desbalance de clases, por lo que es crucial complementar con otras métricas.
 
-<img width="822" height="774" alt="image" src="https://github.com/user-attachments/assets/dbe1545b-77a7-4684-9578-b5d4ba4e5197" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/dbe1545b-77a7-4684-9578-b5d4ba4e5197" />
+
+
+<h3>Presición</h3>
+
+El análisis de la precisión de los modelos también mostró una clara ventaja para la Regresión Logística, con un valor de 96.5%. Esto significa que cuando el modelo de regresión logística predice que una opinión pertenece a un ODS específico, hay una alta probabilidad de que esa predicción sea correcta. Este alto valor de precisión, combinado con la alta exactitud, refuerza el buen desempeño de este modelo, aunque el factor decisivo para la conclusión final deberá ser el puntaje F1, que considera también al recall.
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/3c595322-8819-4d2d-89d4-3b2443ae142b" />
+
+
+<h3>F1 Score</h3>
+
+Al analizar la métrica más crítica para este proyecto, el puntaje F1, la Regresión Logística se confirma como el modelo de mejor rendimiento, alcanzando un valor de 0.965. Este resultado es significativamente más sólido que los de Naive Bayes (0.954) y KNN (0.946). El alto puntaje F1 indica que la Regresión Logística no solo logra una alta precisión en sus predicciones, sino que también tiene un excelente recall, lo que le permite identificar correctamente un alto porcentaje de las opiniones que pertenecen a cada clase, incluso en un escenario de desbalance de datos. Por lo tanto, el puntaje F1, que equilibra ambas métricas, establece que la Regresión Logística es la opción más fiable para la tarea de clasificación.
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/2cd1a115-a1c5-41b6-b38e-50b1d38301f3" />
+
 
 </details>
 
 <details>
-<summary>Descripción resultados</summary>
+<summary><h2>Descripción resultados</h2></summary>
 
 El proyecto de analítica de textos tiene como objetivo clasificar automáticamente las opiniones de ciudadanos y relacionarlas con los obejtivos de desarrollo sostenible (ODS) 1, 3 y 4. Para lograr esto, se evaluaron tres modelos de clasificación
 
@@ -64,4 +80,30 @@ Precisión: La precisión también mostró una ventaja para la Regresión Logís
 F1-score: Siendo la métrica más importante para este proyecto, confirmó que el mejor modelo es Regresión Logística, con un valor de 96.4%. Este puntaje, que equilibra la precisión y el recall, asegurando que el modelo no solo es preciso, sino que también es robusto en la identificación de opiniones de todas las categorías, incluso si los datos están desbalanceados.
 
 En conclusión, el modelo de Regresión Logística es la mejor elección para la organización. Esto dado su buen rendimiento en todas las métricas de calidad, lo convierte en una herramienta fiable y precisa para automatizar el proceso de clasificación de opiniones, ahorrando tiempo y recursos que, de no ser por el algoritmo, requerirían de una revisión manual.
+
+
+</details>
+<details>
+<summary><h2>Análisis de las palabras clave y estrategias para la organización</h2></summary>
+Los modelos de clasificación implementados buscan identificar patrones lingüísticos que sean claves para diferenciar las opiniones relacionadas con cada ODS. Como el modelo opera a nivel matemático, podemos inferir que las palabras más importantes para la clasificación de cada ODS son:
+
+Fin de la pobreza (ODS 1): Palabras como "pobreza", "ingresos", "empleo", "economía" y "oportunidades".
+
+Salud y bienestar (ODS 3): Palabras como "salud", "hospital", "médico", "enfermedad" y "bienestar".
+
+Educación de calidad (ODS 4) : Palabras como "educación", "aprendizaje", "escuela", "profesor" y "conocimiento".
+
+Esta información se puede considerar importante para la UNFA, dado que podemos plantear las siguientes estrategias:
+
+Estrategia 1: Monitoreo en tiempo real.
+
+Propuesta: Implementar el modelo de Regresión Logística para clasificar automáticamente las opiniones de los ciudadanos a medida que llegan a través de plataformas digitales.
+
+Esto permitirá a la organización obtener un pulso en tiempo real de las preocupaciones de la población. En lugar de procesar la información de forma manual o mensual, la organización puede responder de manera ágil a tendencias emergentes en áreas como la salud o la educación. Por ejemplo, un aumento repentino en las opiniones sobre acceso a hospitales, podría alertar a los equipos de salud para que investiguen posibles problemas en un área específica.
+
+Estrategia 2: Creación de campañas dirigidas.
+
+Propuesta: Utilizar la información de los patrones lingüísticos para diseñar campañas de comunicación o políticas públicas más efectivas.
+
+Si el modelo identifica consistentemente palabras clave como falta de oportunidades laborales en las opiniones sobre el ODS 1, la organización puede enfocar sus mensajes y programas de ayuda en la creación de empleo o capacitación. Esta información es valiosa porque permite a la UNFPA pasar de un enfoque general a una estrategia de intervención basada en las necesidades reales de la población.
 </details>
