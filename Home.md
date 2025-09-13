@@ -19,7 +19,7 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
     - **Horas dedicadas:** Aproximadamente 10 horas.
     - **Algoritmo trabajado:** Regresión logística.
 - **Juliana Ballesteros (Líder de Proyecto & Negocio):**
-    - **Tareas:** Asumió la responsabilidad de la gestión general del proyecto. Esto implicó organizar las reuniones de seguimiento, asegurarse de que las tareas se distribuyeran equitativamente y mantener el enfoque del grupo. También fue responsable de la implementación del modelo de Bayes Ingenuo, y de la realización de las conclusiones generales.
+    - **Tareas:** Asumió la responsabilidad de la gestión general del proyecto. Esto implicó organizar las reuniones de seguimiento, asegurarse de que las tareas se distribuyeran equitativamente y mantener el enfoque del grupo. También fue responsable de la implementación del modelo de Bayes Ingenuo, y del piepeline final junto a las conclusiones finales.
     - **Horas dedicadas:** Aproximadamente 10 horas.
     - **Algoritmo trabajado:** Bayes ingenuo.
 
