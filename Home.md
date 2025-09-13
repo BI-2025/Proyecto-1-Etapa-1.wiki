@@ -39,4 +39,19 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
 
 <details>
 <summary>Descripción resultados</summary>
+
+El proyecto de analítica de textos tiene como objetivo clasificar automáticamente las opiniones de ciudadanos y relacionarlas con los obejtivos de desarrollo sostenible (ODS) 1, 3 y 4. Para lograr esto, se evaluaron tres modelos de clasificación
+
+K-Nearest Neighbors (KNN)
+Naive Bayes
+Regresión Logística
+El análisis de las métricas de calidad (Exactitud, Precisión y F1-Score) arrojó resultados consistentes que permitieron la selección de un modelo óptimo para la organización:
+
+Exactitud: La exactitud general de los modelos fue notablemente alta, superando el 94% en todos los casos. La Regresión Logística lideró con una exactitud del 96.7%, indicando que fue capaz de realizar la mayor cantidad de predicciones correctas entre todos los modelos.
+
+Precisión: La precisión también mostró una ventaja para la Regresión Logística, con un valor de 96.5%. Esto es de gran utilidad para la organización, ya que garantiza que cuando el modelo clasifica una opinión en un ODS específico, la probabilidad de que esa clasificación sea correcta es muy alta.
+
+F1-score: Siendo la métrica más importante para este proyecto, confirmó que el mejor modelo es Regresión Logística, con un valor de 96.4%. Este puntaje, que equilibra la precisión y el recall, asegurando que el modelo no solo es preciso, sino que también es robusto en la identificación de opiniones de todas las categorías, incluso si los datos están desbalanceados.
+
+En conclusión, el modelo de Regresión Logística es la mejor elección para la organización. Esto dado su buen rendimiento en todas las métricas de calidad, lo convierte en una herramienta fiable y precisa para automatizar el proceso de clasificación de opiniones, ahorrando tiempo y recursos que, de no ser por el algoritmo, requerirían de una revisión manual.
 </details>
