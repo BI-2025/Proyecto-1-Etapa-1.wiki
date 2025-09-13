@@ -9,6 +9,48 @@ A continuació se encuentra la lista con los entregables
 
 <details>
 <summary><h2>Entendimiento y preparación de datos</h2></summary>
+
+<h2>Entendimiento</h2>
+
+El conjunto de datos cuenta con dos columnas: la columna de _Textos_, que contiene las opiniones de los ciudadanos en formato de texto libre, y la columna de _labels_, que corresponde al ODS al cual pertenece cada opinion (ODS 1, 3 y 4). 
+
+<img width="500" height="149" alt="image" src="https://github.com/user-attachments/assets/3f903e38-28b8-489f-82ea-ac43e57c9ac4" />
+
+Al observar los registros en la columna textos se identifica que las opiniones contienen caracteres especiales  como acentos y el uso de comillas. Estos elementos son relevantes en la etapa de preprocesamiento, ya que requieren técnicas de normalización (como el manejo de tildes y símbolos) para asegurar una correcta vectorización de los textos.
+
+<h3>Distribución de etiquetas (ODS)</h3>
+
+Al analizar la variable objetivo (labels), se observa un desbalance en la cantidad de opiniones por ODS. En particular, el ODS 4 (Educación de calidad) es la categoría con mayor frecuencia, seguido por el ODS 3 (Salud y bienestar) y finalmente el ODS 1 (Fin de la pobreza).
+
+Esto implica que el modelo debe ser evaluado con métricas que consideren este desbalance (como el F1-macro), ya que si solo se mide la exactitud, el algoritmo podría inclinarse hacia la clase mayoritaria (ODS 4) y aun así mostrar un buen desempeño sin clasificar correctamente las clases minoritarias.
+
+<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/b923b26d-c060-4289-b1ce-22e94ea500e0" />
+
+<h3>Análisis columna textos</h3>
+
+En la exploración de la columna textos se observa que las opiniones presentan una variabilidad en extensión, con un promedio de 500 palabras. Asimismo, se identificó la frecuencia predominante de palabras vacías como “de” o “y”, lo cual refuerza la necesidad de aplicar técnicas de eliminación de stopwords durante el preprocesamiento para reducir sesgos.
+
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/5366e927-fcd3-4302-bf63-66ef347a6941" />
+
+Además, no se encontraron valores nulos ni duplicados.
+
+<h2>Limpieza de datos</h2>
+
+<h3>Normalización</h3>
+
+Se transformaron tdas las palabras a minúsculas, se eliminaron tildes y acentos, signos de puntuación y espacios innecesarios. Esto nos permitio unificar las palabras y evitar que variantes como Casa y casa fueran tratadas diferentes.
+
+<h3>Tokenización y stopwords</h3>
+
+Se aplico la tokenización de los textos y se eliminaron stopwords en español (el, la, y, de, etc). De esta forma se redujo el ruido y se conservaron las palabras más significativas para el modelo.
+
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/c6b73b0d-e88b-4676-9da1-7f1741bb2384" />
+
+
+<h3>Vectorización con TF-IDF</h3>
+
+Por ultimo, se uso la técnica de TF-IDF para representar los textos de forma numérica. Además, se definio que las palabras debian aparecer en al menos tres documentos para ser consideradas, esto con el fin de priorizar aquellas con mayor relevancia y evitar que palabraas poco frecuentes afectaran el desempeño de la clasificación de ODS.
+
 </details>
 
 
