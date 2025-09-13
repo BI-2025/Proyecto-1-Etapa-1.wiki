@@ -2,7 +2,7 @@ El objetivo principal de este proyecto es clasificar opiniones ciudadanas en los
 
 A continuació se encuentra la lista con los entregables (Todos los archivos se encuentran en el repositorio)
 * Presentación
-* [Canvas aprendizaje automatico](CanvasML_v1.2.1.pdf)
+* [Canvas aprendizaje automatico](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/CanvasML_v1.2.1.pdf)
 * Entendimiento y preparacón de datos
 * Modelado y evaluación
 * Resultados
