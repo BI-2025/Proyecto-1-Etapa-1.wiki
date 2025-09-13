@@ -8,7 +8,7 @@ A continuació se encuentra la lista con los entregables (Todos los archivos se 
 * [Resultados]
 * [Trabajo en equipo]
 
-<details>
+<details open>
 <summary><h2>Entendimiento y preparación de datos</h2></summary>
 
 <h2>Entendimiento</h2>
@@ -55,7 +55,7 @@ Por ultimo, se uso la técnica de TF-IDF para representar los textos de forma nu
 </details>
 
 
-<details>
+<details open>
 <summary><h2>Resultados</h2></summary>
 
 El proyecto de analítica de textos tiene como objetivo clasificar automáticamente las opiniones de ciudadanos y relacionarlas con los obejtivos de desarrollo sostenible (ODS) 1, 3 y 4. Para lograr esto, se evaluaron tres modelos de clasificación
@@ -73,7 +73,7 @@ F1-score: Siendo la métrica más importante para este proyecto, confirmó que e
 
 En conclusión, el modelo de Regresión Logística es la mejor elección para la organización. Esto dado su buen rendimiento en todas las métricas de calidad, lo convierte en una herramienta fiable y precisa para automatizar el proceso de clasificación de opiniones, ahorrando tiempo y recursos que, de no ser por el algoritmo, requerirían de una revisión manual.
 
-<details>
+<details open>
 <summary><h3>Metricas de calidad </h3></summary>
 
 <h3>Exactitud</h3>
@@ -99,7 +99,7 @@ Al analizar la métrica más crítica para este proyecto, el puntaje F1, la Regr
 
 </details>
 
-<details>
+<details open>
 <summary><h3>Análisis de las palabras clave y estrategias para la organización</h3></summary>
 Los modelos de clasificación implementados buscan identificar patrones lingüísticos que sean claves para diferenciar las opiniones relacionadas con cada ODS. Como el modelo opera a nivel matemático, podemos inferir que las palabras más importantes para la clasificación de cada ODS son:
 
@@ -129,7 +129,7 @@ Si el modelo identifica consistentemente palabras clave como falta de oportunida
 
 
 
-<details>
+<details open>
 
 <summary><h2>Trabajo en equipo</h2></summary>
 
