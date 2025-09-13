@@ -38,6 +38,16 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
 </details>
 
 <details>
+<summary>Metricas de calidad y modelo escogido</summary>
+### Exactitud
+
+Al comparar la exactitud de los tres modelos (KNN, Naive Bayes y Regresión Logística), la Regresión Logística se posicionó como el modelo con el mejor desempeño, alcanzando una exactitud de 96.7%. Esto indica que este modelo fue el que, en términos generales, realizó el mayor número de predicciones correctas en el conjunto de prueba. Sin embargo, la exactitud por sí sola puede ser una métrica engañosa en casos de desbalance de clases, por lo que es crucial complementar con otras métricas.
+
+<img width="822" height="774" alt="image" src="https://github.com/user-attachments/assets/dbe1545b-77a7-4684-9578-b5d4ba4e5197" />
+
+</details>
+
+<details>
 <summary>Descripción resultados</summary>
 
 El proyecto de analítica de textos tiene como objetivo clasificar automáticamente las opiniones de ciudadanos y relacionarlas con los obejtivos de desarrollo sostenible (ODS) 1, 3 y 4. Para lograr esto, se evaluaron tres modelos de clasificación
