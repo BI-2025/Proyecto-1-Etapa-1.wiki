@@ -4,7 +4,7 @@ A continuació se encuentra la lista con los entregables
 
 <details>
 
-<summary><h2>Integrantes y roles de grupo</h2></summary>
+<summary><h2>Trabajo en equipo</h2></summary>
 
 Para este proyecto, el grupo se organizó con el objetivo de clasificar opiniones de ciudadanos en los ODS 1, 3 y 4, buscando el mejor modelo según el puntaje F1. Se definieron los siguientes roles para cada integrante:
 
