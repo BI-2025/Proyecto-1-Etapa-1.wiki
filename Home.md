@@ -47,7 +47,7 @@ Al comparar la exactitud de los tres modelos (KNN, Naive Bayes y Regresión Log�
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/dbe1545b-77a7-4684-9578-b5d4ba4e5197" />
 
 
-<h3>Presición</h3>
+<h3>precisión</h3>
 
 El análisis de la precisión de los modelos también mostró una clara ventaja para la Regresión Logística, con un valor de 96.5%. Esto significa que cuando el modelo de regresión logística predice que una opinión pertenece a un ODS específico, hay una alta probabilidad de que esa predicción sea correcta. Este alto valor de precisión, combinado con la alta exactitud, refuerza el buen desempeño de este modelo, aunque el factor decisivo para la conclusión final deberá ser el puntaje F1, que considera también al recall.
 
