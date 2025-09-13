@@ -37,5 +37,5 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
     - Aprovechar más cada horario de atención y usar el slack como herramienta de resolución de dudas
 </details>
 <details>
-<summary>Descripción resultados<summary>
+<summary>Descripción resultados</summary>
 </details>
