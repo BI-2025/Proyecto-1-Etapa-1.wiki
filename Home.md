@@ -5,8 +5,8 @@ A continuació se encuentra la lista con los entregables (Todos los archivos se 
 * [Canvas aprendizaje automatico](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/CanvasML_v1.2.1.pdf)
 * [Entendimiento y preparacón de datos](#entendimiento-y-preparación-de-datos)
 * [Notebook]
-* [Resultados]
-* [Trabajo en equipo]
+* [Resultados](#resultados)
+* [Trabajo en equipo](#trabajo-en-equipo)
 
 <details open>
 <summary><h2>Entendimiento y preparación de datos</h2></summary>
