@@ -34,4 +34,4 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
     - Mejor planificación inicial: Aunque tuvimos reuniones, una planificación más detallada desde el principio podría haber evitado parte de la confusión inicial sobre los conceptos.
     - Aprovechar más cada horario de atención y usar el slack como herramienta de resolución de dudas
 
-### **Sección 4**
+### **Resultados**
