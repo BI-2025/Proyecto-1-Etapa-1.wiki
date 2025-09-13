@@ -6,6 +6,8 @@ A continuació se encuentra la lista con los entregables (Todos los archivos se 
 * [Entendimiento y preparacón de datos](#entendimiento-y-preparación-de-datos)
 * [Notebook]
 * [Resultados](#resultados)
+* [Video]
+* [Excel]
 * [Trabajo en equipo](#trabajo-en-equipo)
 
 <details open>
