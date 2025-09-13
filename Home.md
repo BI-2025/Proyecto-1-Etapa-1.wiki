@@ -13,14 +13,6 @@ A continuació se encuentra la lista con los entregables
 
 
 <details>
-<summary><h3>Modelado y evaluación</h3></summary>
-
-<h3>Regresión Logística</h3>
-
-
-</details>
-
-<details>
 <summary><h2>Resultados</h2></summary>
 
 <details>
