@@ -16,7 +16,7 @@ A continuació se encuentra la lista con los entregables
 <summary><h2>Resultados</h2></summary>
 
 <details>
-<summary><h3>Metricas de calidad y modelo escogido</h3></summary>
+<summary><h2>Metricas de calidad y modelo escogido</h2></summary>
 
 <h3>Exactitud</h3>
 
@@ -73,7 +73,7 @@ Si el modelo identifica consistentemente palabras clave como falta de oportunida
 
 <details>
 
-<summary><h3>Trabajo en equipo</h3></summary>
+<summary><h2>Trabajo en equipo</h2></summary>
 
 Para este proyecto, el grupo se organizó con el objetivo de clasificar opiniones de ciudadanos en los ODS 1, 3 y 4, buscando el mejor modelo según el puntaje F1. Se definieron los siguientes roles para cada integrante:
 
