@@ -4,10 +4,11 @@ A continuació se encuentra la lista con los entregables:
 * [Presentación](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/Presentaci%C3%B3n-Etapa-1.pdf)
 * [Canvas aprendizaje automatico](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/CanvasML_v1.2.1.pdf)
 * [Entendimiento y preparacón de datos](#entendimiento-y-preparación-de-datos)
-* [Notebook]
+* [Notebook](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/Proyecto_1_BI.ipynb)
 * [Resultados](#resultados)
 * [Video](https://youtu.be/6g80cb6Blnc)
-* [Excel]
+* [Excel resultados](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/opiniones_con_pred%20(1).xlsx)
+* [Modelo seleccionado](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/pipeline_ods_inferencia.joblib)
 * [Trabajo en equipo](#trabajo-en-equipo)
 
 <details open>
