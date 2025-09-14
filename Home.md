@@ -10,6 +10,7 @@ A continuació se encuentra la lista con los entregables:
 * [Excel resultados](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/opiniones_con_pred%20(1).xlsx)
 * [Modelo seleccionado](https://github.com/BI-2025/Proyecto-1-Etapa-1/blob/main/pipeline_ods_inferencia.joblib)
 * [Trabajo en equipo](#trabajo-en-equipo)
+* [Uso de inteligencia artificial](#uso-inteligencia-artificial)
 
 <details open>
 <summary><h2>Entendimiento y preparación de datos</h2></summary>
@@ -171,5 +172,12 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
     - Aprovechar más cada horario de atención y usar el slack como herramienta de resolución de dudas
 </details>
 
+<details open>
+
+<summary><h2>Uso de inteligencia artificial</h2></summary>
+
+Para el desarrollo de este proyecto utilizamos herramientas de inteligencia artificial (IA) como apoyo en diferentes etapas. En particular, empleamos ChatGPT como recurso complementario para:
+* Corregir errores en el codigo
+* Resolver dudas conceptuales
 
 
