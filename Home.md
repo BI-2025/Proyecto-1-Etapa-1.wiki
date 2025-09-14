@@ -178,6 +178,7 @@ Para este proyecto, el grupo se organizó con el objetivo de clasificar opinione
 
 Para el desarrollo de este proyecto utilizamos herramientas de inteligencia artificial (IA) como apoyo en diferentes etapas. En particular, empleamos ChatGPT como recurso complementario para:
 * Corregir errores en el codigo
-* Resolver dudas conceptuales
+* Resolver dudas conceptuales y tecnicas de los algoritmos de clasificación
+* Mejorar la redacción y organización del informe
 
 
