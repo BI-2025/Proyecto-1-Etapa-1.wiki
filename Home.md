@@ -6,7 +6,7 @@ A continuació se encuentra la lista con los entregables:
 * [Entendimiento y preparacón de datos](#entendimiento-y-preparación-de-datos)
 * [Notebook]
 * [Resultados](#resultados)
-* [Video]
+* [Video](https://youtu.be/6g80cb6Blnc)
 * [Excel]
 * [Trabajo en equipo](#trabajo-en-equipo)
 
